@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project name="C:\xampp\htdocs\parkingcw-master\parkingcw-master.clpprj">
+ <settings>
+  <PM_URL><![CDATA[http://localhost/C:/xampp/htdocs/parkingcw-master]]></PM_URL>
+  <PM_HOME_URL><![CDATA[http://localhost/C:/xampp/htdocs/parkingcw-master]]></PM_HOME_URL>
+  <PM_LIBS><![CDATA[]]></PM_LIBS>
+  <PM_FTP_CONNECTION><![CDATA[]]></PM_FTP_CONNECTION>
+  <PM_FTP_DIR><![CDATA[]]></PM_FTP_DIR>
+  <PM_FTP_UPLOAD_ON_SAVE><![CDATA[INT:0]]></PM_FTP_UPLOAD_ON_SAVE>
+  <PM_LANGUAGE><![CDATA[]]></PM_LANGUAGE>
+ </settings>
+ <removed value=";"/>
+ <added value=""/>
+ <lastopfiles>
+  <file name="C:\xampp\htdocs\parkingcw-master\index.html"/>
+  <lastactivefile name=""/>
+ </lastopfiles>
+ <todoblock/>
+ <dbgurls/>
+ <filescache>
+  <file name="C:\xampp\htdocs\parkingcw-master\JS\core.js" crc="1684903363598"/>
+  <file name="C:\xampp\htdocs\parkingcw-master\JS\bootstrap.min.js" crc="1684903363495"/>
+  <file name="C:\xampp\htdocs\parkingcw-master\CSS\style.css" crc="1684903362917"/>
+  <file name="C:\xampp\htdocs\parkingcw-master\CSS\bootstrap.min.css" crc="1684903362805"/>
+  <file name="C:\xampp\htdocs\parkingcw-master\README.md" crc="1684903362572"/>
+  <file name="C:\xampp\htdocs\parkingcw-master\index.html" crc="1695054575398"/>
+ </filescache>
+</project>
